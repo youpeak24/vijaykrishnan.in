@@ -1,0 +1,87 @@
+import React from 'react';
+import { filmmaker } from '../data/filmmaker';
+
+const UPDATED = '24 November 2026';
+
+const Section: React.FC<{ title: string; children: React.ReactNode }> = ({ title, children }) => (
+  <section className="mb-12">
+    <h2 className="font-display text-3xl md:text-4xl text-ivory mb-4 tracking-wide">{title}</h2>
+    <div className="space-y-4 body-text">{children}</div>
+  </section>
+);
+
+const Privacy: React.FC = () => (
+  <>
+    <section className="bg-cinemaBlack pt-36 pb-12 md:pt-44">
+      <div className="container-wide">
+        <p className="eyebrow text-gold mb-6">Legal</p>
+        <h1 className="font-display text-6xl md:text-8xl text-ivory leading-none mb-6">PRIVACY POLICY</h1>
+        <p className="font-body text-sm text-silver/80">Last updated: {UPDATED}</p>
+      </div>
+    </section>
+
+    <section className="bg-charcoal section-padding">
+      <div className="container-wide max-w-3xl">
+        <Section title="Who we are">
+          <p>
+            This is the personal website of {filmmaker.name} (vijaykrishnan.in). You can contact the site owner at{' '}
+            <a className="text-gold underline underline-offset-2 hover:text-ivory" href={`mailto:${filmmaker.email}`}>
+              {filmmaker.email}
+            </a>
+            .
+          </p>
+        </Section>
+
+        <Section title="What this website collects">
+          <p>
+            You do not need an account to use this website, and it does not sell or share your personal data for
+            advertising.
+          </p>
+          <p>
+            <strong className="text-ivory">Contact form.</strong> The form on the contact page does not store or send
+            your message from our servers. When you press the button, it opens your own email app with the message
+            ready to send. The email is only delivered if you send it, and it is then handled by your email provider
+            and the recipient’s email provider.
+          </p>
+          <p>
+            <strong className="text-ivory">AI chat assistant.</strong> If you use the chat assistant, the messages you
+            type are sent to our server and to a third-party AI service provider (Groq) so that a reply can be
+            generated. Please do not share passwords, financial details or other sensitive information in the chat.
+            Your conversation is kept in your browser’s session storage and is cleared when you close the tab.
+          </p>
+          <p>
+            <strong className="text-ivory">Analytics.</strong> If website analytics (such as Google Analytics) are
+            enabled, they collect anonymous usage information such as the pages visited, approximate location and
+            device type, to help us understand how the site is used. Analytics respect the “Do Not Track” browser
+            setting and are not loaded when it is on.
+          </p>
+        </Section>
+
+        <Section title="Cookies and browser storage">
+          <p>
+            This website uses your browser’s session storage to remember that the intro animation has already played and
+            to keep your chat conversation during a visit. Both are removed when you close the tab. If analytics are
+            enabled, the analytics provider may set its own cookies.
+          </p>
+        </Section>
+
+        <Section title="Your choices">
+          <p>
+            You can turn on “Do Not Track” in your browser, block cookies, or simply not use the chat assistant. To ask
+            about, correct or delete any personal information you have emailed to us, write to{' '}
+            <a className="text-gold underline underline-offset-2 hover:text-ivory" href={`mailto:${filmmaker.email}`}>
+              {filmmaker.email}
+            </a>
+            .
+          </p>
+        </Section>
+
+        <Section title="Changes to this policy">
+          <p>If this policy changes, the date at the top of this page will be updated.</p>
+        </Section>
+      </div>
+    </section>
+  </>
+);
+
+export default Privacy;
