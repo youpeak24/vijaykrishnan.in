@@ -21,6 +21,7 @@ import Preloader from './components/cinematic/Preloader';
 import PageTransition from './components/cinematic/PageTransition';
 import ChatAssistant from './components/chatbot/ChatAssistant';
 import FloatingSocials from './components/common/FloatingSocials';
+import InstallPrompt from './components/common/InstallPrompt';
 import { SiteMetricsProvider, useSiteMetrics } from './context/SiteMetricsContext';
 import { useSeo } from './seo/useSeo';
 import { shouldShowPreloader, markPreloaderShown } from './seo/preloaderPolicy';
@@ -92,6 +93,7 @@ function AppInner() {
       </PageTransition>
       <Footer />
       <FloatingSocials />
+      <InstallPrompt />
       <ChatAssistant />
     </>
   );

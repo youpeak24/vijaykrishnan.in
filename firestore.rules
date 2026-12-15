@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Public visit counter. Anyone can read it; a write may only raise each counter by 1 per request,
+    // may only touch the known fields, and can never delete the document.
+    match /siteStats/global {
+      function after(f) { return f in request.resource.data ? request.resource.data[f] : 0; }
+      function before(f) { return resource != null && f in resource.data ? resource.data[f] : 0; }
+      function validFields() {
+        return request.resource.data.keys().hasOnly(['totalVisits', 'totalActivities', 'lastActivity', 'updatedAt']);
+      }
+      function validStep() {
+        return after('totalVisits') - before('totalVisits') in [0, 1]
+          && after('totalActivities') - before('totalActivities') in [0, 1];
+      }
+
+      allow read: if true;
+      allow create, update: if validFields() && validStep();
+      allow delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
