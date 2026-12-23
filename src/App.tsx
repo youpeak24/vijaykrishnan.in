@@ -7,7 +7,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Home from './pages/Home';
 import About from './pages/About';
 import Brands from './pages/Brands';
-import Projects from './pages/Projects';
 import Gallery from './pages/Gallery';
 import Contact from './pages/Contact';
 import Privacy from './pages/Privacy';
@@ -83,7 +82,6 @@ function AppInner() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/brands" element={<Brands />} />
-            <Route path="/projects" element={<Projects />} />
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/privacy" element={<Privacy />} />

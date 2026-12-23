@@ -10,7 +10,6 @@ const navLinks = [
   { label: 'HOME', href: '/' },
   { label: 'ABOUT', href: '/about' },
   { label: 'BRANDS', href: '/brands' },
-  { label: 'PROJECTS', href: '/projects' },
   { label: 'GALLERY', href: '/gallery' },
 ];
 

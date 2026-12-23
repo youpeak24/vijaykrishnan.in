@@ -137,6 +137,25 @@ const BrandDossierCard: React.FC<{ brand: BrandProfile }> = ({ brand }) => {
           {/* Right Column: Metrics, Offerings, Contact & CTA */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-6">
             <div className="space-y-6">
+              {/* Website Screenshot */}
+              <a
+                href={brand.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="VISIT"
+                className="group block aspect-video overflow-hidden bg-graphite border border-ivory/10"
+              >
+                <img
+                  src={brand.image}
+                  alt={`${brand.name} website screenshot`}
+                  width={1200}
+                  height={675}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                />
+              </a>
+
               {/* Key Metrics */}
               <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 gap-3">
                 {brand.metrics.map((metric) => (

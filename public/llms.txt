@@ -6,7 +6,6 @@
 - [Home](https://vijaykrishnan.in/): Overview and career timeline
 - [About](https://vijaykrishnan.in/about): Biography and career timeline
 - [Brands](https://vijaykrishnan.in/brands): Verified portfolio & breakdown of 12 featured brands and websites
-- [Projects](https://vijaykrishnan.in/projects): Youpeak Tech and its websites and platforms, with screenshots
 - [Gallery](https://vijaykrishnan.in/gallery): Photos
 - [Contact](https://vijaykrishnan.in/contact): Get in touch
 

@@ -53,7 +53,6 @@ const NAV = [
   ['/', 'Home'],
   ['/about', 'About'],
   ['/brands', 'Brands'],
-  ['/projects', 'Projects'],
   ['/gallery', 'Gallery'],
   ['/contact', 'Contact'],
   ['/privacy', 'Privacy'],

@@ -12,7 +12,6 @@ import { timeline } from '../data/timeline';
 import { faq } from '../data/faq';
 import { gallery } from '../data/gallery';
 import { brands } from '../data/brands';
-import { projects } from '../data/projects';
 
 // ─── Site constants ──────────────────────────────────────────────────────────
 export const SITE = {
@@ -31,7 +30,7 @@ export const SITE = {
    * Bump when site content meaningfully changes. Used as <lastmod> in sitemap.xml.
    * (Google ignores lastmod when it is always "today", so keep this honest.)
    */
-  lastModified: '2026-12-12',
+  lastModified: '2026-12-23',
 } as const;
 
 export const abs = (path: string): string => {
@@ -171,6 +170,7 @@ export const ROUTES: RouteSeo[] = [
     changefreq: 'weekly',
     priority: 0.9,
     breadcrumbs: [home, { name: 'Brands', path: '/brands' }],
+    images: brands.map((b) => ({ loc: abs(b.image), title: `${b.name} website screenshot` })),
     schema: [
       page('/brands', ['CollectionPage', 'WebPage'], 'Brands & Websites Portfolio — S Vijay Krishnan', {
         about: ownerRef,
@@ -198,45 +198,6 @@ export const ROUTES: RouteSeo[] = [
             text: `${b.domain} — ${b.name} (${b.categoryLabel}): ${b.summary}`,
             href: b.url,
           })),
-        },
-      ],
-    },
-  },
-  {
-    path: '/projects',
-    title: 'Projects by Youpeak Tech — S Vijay Krishnan',
-    description:
-      'Websites and platforms from Youpeak Tech, led by CEO S Vijay Krishnan, including YouPeak, SI Coin, VK Vacations and VKS Film Production.',
-    heading: 'Our Projects',
-    ogType: 'website',
-    image: SITE.ogImage,
-    imageAlt: SITE.ogImageAlt,
-    changefreq: 'weekly',
-    priority: 0.8,
-    breadcrumbs: [home, { name: 'Projects', path: '/projects' }],
-    images: projects.map((p) => ({ loc: abs(p.image), title: `${p.title} website screenshot` })),
-    schema: [
-      page('/projects', ['CollectionPage', 'WebPage'], 'Projects by Youpeak Tech', {
-        about: ownerRef,
-        mainEntity: {
-          '@type': 'ItemList',
-          numberOfItems: projects.length,
-          itemListElement: projects.map((p, idx) => ({
-            '@type': 'ListItem',
-            position: idx + 1,
-            name: p.title,
-            description: p.desc,
-            ...(p.link ? { url: p.link } : {}),
-          })),
-        },
-      }),
-    ],
-    body: {
-      paragraphs: ['Websites and platforms from Youpeak Tech, where S Vijay Krishnan is CEO.'],
-      list: [
-        {
-          title: 'Projects',
-          items: projects.map((p) => ({ text: `${p.title} (${p.status}): ${p.desc}`, href: p.link })),
         },
       ],
     },

@@ -10,6 +10,7 @@
       "permanent": true
     },
     { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/projects", "destination": "/brands", "permanent": true },
     { "source": "/filmography", "destination": "/about", "permanent": true },
     { "source": "/films/:slug*", "destination": "/about", "permanent": true },
     { "source": "/press-awards", "destination": "/about", "permanent": true },

@@ -30,6 +30,8 @@ export interface BrandProfile {
   statusBadge: string;
   leadershipNote?: string;
   accent: string;
+  /** Website screenshot in public/brand-images/ (1200×675). */
+  image: string;
   summary: string;
   explanation: string[];
   offerings: string[];
@@ -54,6 +56,7 @@ export const BRAND_CATEGORIES: { label: string; value: 'all' | BrandCategory }[]
 export const brands: BrandProfile[] = [
   {
     id: 'fairclaimfoundation',
+    image: '/brand-images/fairclaim.jpg',
     index: '01',
     domain: 'fairclaimfoundation.org',
     url: 'https://www.fairclaimfoundation.org/',
@@ -90,6 +93,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'sicoinx-com',
+    image: '/brand-images/sicoin.jpg',
     index: '02',
     domain: 'sicoinx.com',
     url: 'https://www.sicoinx.com/',
@@ -127,6 +131,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'sicoinx-in',
+    image: '/brand-images/sicoin.jpg',
     index: '03',
     domain: 'sicoinx.in',
     url: 'https://www.sicoinx.in/',
@@ -164,6 +169,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'vibemedianetworks',
+    image: '/brand-images/vibemedia.jpg',
     index: '04',
     domain: 'vibemedianetworks.in',
     url: 'https://www.vibemedianetworks.in/',
@@ -198,6 +204,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'vkgold',
+    image: '/brand-images/vkgold.jpg',
     index: '05',
     domain: 'vkgold.in',
     url: 'https://vkgold.in/',
@@ -235,6 +242,7 @@ export const brands: BrandProfile[] = [
   {
     // The website was not online when this was added. Fill in the details once it is.
     id: 'vkiasacademy',
+    image: '/brand-images/vkiasacademy.jpg',
     index: '06',
     domain: 'vkiasacademy.com',
     url: 'https://vkiasacademy.com/',
@@ -254,6 +262,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'vkperfumes',
+    image: '/brand-images/vkperfumes.jpg',
     index: '07',
     domain: 'vkperfumes.in',
     url: 'https://www.vkperfumes.in/',
@@ -291,6 +300,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'vksfilm',
+    image: '/brand-images/vksfilm.jpg',
     index: '08',
     domain: 'vksfilm.com',
     url: 'https://www.vksfilm.com/',
@@ -328,6 +338,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'vktime',
+    image: '/brand-images/vktime.jpg',
     index: '09',
     domain: 'vktime.in',
     url: 'https://vktime.in/',
@@ -364,6 +375,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'vkvacations',
+    image: '/brand-images/vkvacations.jpg',
     index: '10',
     domain: 'vkvacations.in',
     url: 'https://www.vkvacations.in/',
@@ -401,6 +413,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'youpeak',
+    image: '/brand-images/youpeak.jpg',
     index: '11',
     domain: 'youpeak.in',
     url: 'https://www.youpeak.in/',
@@ -437,6 +450,7 @@ export const brands: BrandProfile[] = [
   },
   {
     id: 'youpeaktech',
+    image: '/brand-images/youpeaktech.jpg',
     index: '12',
     domain: 'youpeaktech.com',
     url: 'https://www.youpeaktech.com/',
