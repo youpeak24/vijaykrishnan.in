@@ -5,7 +5,7 @@
 ## Key pages
 - [Home](https://vijaykrishnan.in/): Overview and career timeline
 - [About](https://vijaykrishnan.in/about): Biography and career timeline
-- [Brands](https://vijaykrishnan.in/brands): Verified portfolio & breakdown of 12 featured brands and websites
+- [Brands](https://vijaykrishnan.in/brands): Brands and their websites
 - [Gallery](https://vijaykrishnan.in/gallery): Photos
 - [Contact](https://vijaykrishnan.in/contact): Get in touch
 
@@ -19,16 +19,13 @@
 - 2023 to current: CEO, Youpeak Tech
 - 2027: Launching a new movie
 
-## Featured Brands & Websites (`/brands`)
-- [fairclaimfoundation.org](https://www.fairclaimfoundation.org/) — Fairclaim Foundation: Civic-purpose initiative on public education, constructive dialogue, and equitable opportunity (registration/leadership being confirmed; four proposed focus areas).
-- [sicoinx.com](https://www.sicoinx.com/) — SI Coin (SICOINX) Global Portal: Non-custodial digital asset ecosystem exploring SI Token (1B total supply on Solana SPL, $0.005 launch reference, audited reference pricing, wallet comparison directory).
-- [sicoinx.in](https://www.sicoinx.in/) — SI Coin (SICOINX) India Portal: India `.in` portal mirroring the SI Coin ecosystem with dual USD/INR telemetry, IFSC validation, KYC, and Razorpay flows.
-- [vibemedianetworks.in](https://www.vibemedianetworks.in/) — Vibe Media Networks: Tamil Nadu-based Digital Talent & Media Scouting Agency handling creator management, brand deals, WFH, telecalling, part-time, and freelance roles.
-- [vkgold.in](https://vkgold.in/) — VK GOLD: Gold loan redemption, re-pledging, and transfer advisory service with an interactive INR benefit estimator (not a bank, NBFC, or jewellery retailer).
-- [vkiasacademy.com](https://vkiasacademy.com/) — VK IAS Academy: New brand; website coming soon.
-- [vkperfumes.in](https://www.vkperfumes.in/) — VK Perfumes: Tamil Nadu haute parfumerie house and turn-key B2B OEM/private-label fragrance manufacturer with five pre-launch signature collections.
+## Brands & Websites (`/brands`)
+- [vibemedianetworks.in](https://www.vibemedianetworks.in/) — Vibe Media Networks: Digital talent scouting and media agency connecting video creators with brands.
+- [vkgold.in](https://vkgold.in/) — VK Gold: Simple guidance on gold purity, hallmarking and jewellery care.
+- [vkiasacademy.com](https://vkiasacademy.com/) — VK IAS Academy: Civil services academy for UPSC and TNPSC preparation. Website coming soon.
+- [vkperfumes.in](https://www.vkperfumes.in/) — VK Perfumes: Tamil Nadu fragrance house with its own collections and private-label manufacturing.
 - [vksfilm.com](https://www.vksfilm.com/) — VKS Film Production: Film production and visual storytelling studio led by producer S. Vijay Krishnan.
-- [vktime.in](https://vktime.in/) — VK TIME: Luxury international wristwatch brand featuring 19 timepieces across 5 collections with mechanical, automatic, skeleton, and quartz calibres.
-- [vkvacations.in](https://www.vkvacations.in/) — VK Vacations: Chennai-headquartered luxury travel agency offering 10 flagship domestic/international packages and 4 South Indian temple circuits.
-- [youpeak.in](https://www.youpeak.in/) — YouPeak: Flutter-powered video and short-form "Bites" streaming web app where viewers earn Reward Coins and creators publish, promote, and monetize channels.
-- [youpeaktech.com](https://www.youpeaktech.com/) — Youpeak Tech (YOUPEAK TECHNOLOGIES PRIVATE LIMITED): Bangalore-based software, web, mobile app, e-commerce, and AI automation company led by CEO S Vijay Krishnan.
+- [vktime.in](https://vktime.in/) — VK Time: Wristwatch brand with automatic, chronograph and minimalist collections.
+- [vkvacations.in](https://www.vkvacations.in/) — VK Vacations: Chennai travel agency for India and international holidays and South Indian temple tours.
+- [youpeak.in](https://www.youpeak.in/) — YouPeak: Watch videos and Bites and follow creators.
+- [youpeaktech.com](https://www.youpeaktech.com/) — Youpeak Tech: Bangalore technology company building websites, apps and software, led by CEO S Vijay Krishnan.

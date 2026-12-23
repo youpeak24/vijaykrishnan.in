@@ -22,21 +22,18 @@ const KNOWLEDGE = `
 3. 2027: Launching a new movie.
 
 # PAGES
-[Home](/) · [About](/about) (biography and career timeline) · [Brands](/brands) (full breakdown of all 12 featured brands & websites) · [Gallery](/gallery) (photos) · [Contact](/contact).
+[Home](/) · [About](/about) (biography and career timeline) · [Brands](/brands) (the brands and their websites) · [Gallery](/gallery) (photos) · [Contact](/contact).
 
-# BRANDS & WEBSITES (detailed on [Brands](/brands))
-1. [fairclaimfoundation.org](https://www.fairclaimfoundation.org/) — **Fairclaim Foundation**: Civic initiative centered on public education, constructive dialogue, and four proposed focus areas (registration, leadership & programs still being confirmed; not legal advice).
-2. [sicoinx.com](https://www.sicoinx.com/) — **SI Coin (SICOINX) Global Portal**: Transparent non-custodial digital asset ecosystem exploring SI Token (1,000,000,000 SI on Solana SPL, $0.005 reference price, 1.2M SI / $6,000 initial DEX pool, 18+ wallet directory, whitepaper; testnet preview, no yield promises).
-3. [sicoinx.in](https://www.sicoinx.in/) — **SI Coin (SICOINX) India Portal**: Dedicated .in portal serving the identical SI Coin platform with dual USD/INR telemetry, Indian IFSC validation, KYC & Razorpay rails.
-4. [vibemedianetworks.in](https://www.vibemedianetworks.in/) — **Vibe Media Networks**: Tamil Nadu-headquartered Digital Talent & Media Scouting Agency handling creator management, influencer brand deals, WFH, telecalling, part-time, and freelance openings across India.
-5. [vkgold.in](https://vkgold.in/) — **VK GOLD**: Advisory service for gold loan redemption, re-pledging, and transfer assistance across banks, NBFCs & pawn shops with an interactive INR benefit calculator (not a bank, NBFC, or jewellery store; never collects Aadhaar/PAN/OTP online).
-6. [vkiasacademy.com](https://vkiasacademy.com/) — **VK IAS Academy**: New brand; website coming soon. No courses, fees, location or contact details are published yet.
-7. [vkperfumes.in](https://www.vkperfumes.in/) — **VK Perfumes**: Tamil Nadu haute parfumerie & B2B private-label OEM fragrance manufacturer (enquiries@vkperfume.com, +91 90876 15708) with five pre-launch signature scents using regional Madurai jasmine, Pollachi vanilla, Coonoor citrus/tea & Cuddalore vetiver.
-8. [vksfilm.com](https://www.vksfilm.com/) — **VKS Film Production**: Film production and visual storytelling studio led by producer S. Vijay Krishnan (vksfilm@mailproduction.com, +91 90876 15708), offering film production, creative direction, cinematography, post-production & promotional films.
-9. [vktime.in](https://vktime.in/) — **VK TIME**: Luxury wristwatch brand (concierge@vktime.com, +91 90876 15708) with 19 models across 5 collections (₹18,900–₹89,000), mechanical, automatic, 300-pc skeleton, diver & quartz calibres, AR sapphire crystal & 5-year warranty.
-10. [vkvacations.in](https://www.vkvacations.in/) — **VK Vacations**: Chennai-headquartered luxury travel agency (travel@vkvacations.in, +91 90876 15708) offering 10 flagship domestic & international holidays across 65+ destinations, 4 South Indian temple circuits with VIP Darshan & Satvik meals, honeymoon & group tours.
-11. [youpeak.in](https://www.youpeak.in/) — **YouPeak**: Flutter-based video & vertical "Bites" streaming web app where viewers earn Reward Coins (100 coins = ₹1) and creators upload videos, receive Peak Boost tips & run Home-feed promotions.
-12. [youpeaktech.com](https://www.youpeaktech.com/) — **Youpeak Tech** (YOUPEAK TECHNOLOGIES PRIVATE LIMITED, CIN U63120KA2026PTC228028): Bangalore technology company led by CEO S Vijay Krishnan (info@youpeaktech.com, +91 93849 57775) delivering web, custom software, mobile apps, UI/UX, e-commerce, AI & automation, cloud & branding.
+# BRANDS & WEBSITES (shown on [Brands](/brands))
+1. [vibemedianetworks.in](https://www.vibemedianetworks.in/) — **Vibe Media Networks**: Digital talent scouting and media agency connecting video creators with brands.
+2. [vkgold.in](https://vkgold.in/) — **VK Gold**: Simple guidance on gold purity, hallmarking and jewellery care.
+3. [vkiasacademy.com](https://vkiasacademy.com/) — **VK IAS Academy**: Civil services academy for UPSC and TNPSC preparation. Website coming soon.
+4. [vkperfumes.in](https://www.vkperfumes.in/) — **VK Perfumes**: Tamil Nadu fragrance house with its own collections and private-label manufacturing.
+5. [vksfilm.com](https://www.vksfilm.com/) — **VKS Film Production**: Film production and visual storytelling studio led by producer S. Vijay Krishnan.
+6. [vktime.in](https://vktime.in/) — **VK Time**: Wristwatch brand with automatic, chronograph and minimalist collections.
+7. [vkvacations.in](https://www.vkvacations.in/) — **VK Vacations**: Chennai travel agency for India and international holidays and South Indian temple tours.
+8. [youpeak.in](https://www.youpeak.in/) — **YouPeak**: Watch videos and Bites and follow creators.
+9. [youpeaktech.com](https://www.youpeaktech.com/) — **Youpeak Tech**: Bangalore technology company building websites, apps and software, led by CEO S Vijay Krishnan.
 
 # HOW TO CONTACT
 - Email: contact@vijaykrishnan.in. Link: [Email](mailto:contact@vijaykrishnan.in)

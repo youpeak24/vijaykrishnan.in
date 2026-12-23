@@ -162,7 +162,7 @@ export const ROUTES: RouteSeo[] = [
     path: '/brands',
     title: 'Brands & Websites Portfolio — S Vijay Krishnan',
     description:
-      'Explore all 12 featured brands and websites: Youpeak Tech, YouPeak, VKS Film Production, SI Coin (sicoinx.com & sicoinx.in), Vibe Media Networks, VK GOLD, VK IAS Academy, VK Perfumes, VK TIME, VK Vacations, and Fairclaim Foundation.',
+      'Brands and websites: Youpeak Tech, YouPeak, VKS Film Production, Vibe Media Networks, VK Gold, VK IAS Academy, VK Perfumes, VK Time and VK Vacations.',
     heading: 'Brands & Digital Portfolio',
     ogType: 'website',
     image: SITE.ogImage,
@@ -189,7 +189,7 @@ export const ROUTES: RouteSeo[] = [
     ],
     body: {
       paragraphs: [
-        'Comprehensive breakdown of all 12 featured brands and web properties across technology, creator platforms, Web3 digital assets, film production, talent scouting, luxury horology, haute parfumerie, travel, gold loan advisory, civic education, and IAS academy.',
+        'Brands and websites across technology, video, film, media, travel, watches, fragrance, gold and education.',
       ],
       list: [
         {
